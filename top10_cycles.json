@@ -1,0 +1,184 @@
+{
+  "cycles": [
+    {
+      "expected_output_eth": 116.15325043944608,
+      "optimal_input_eth": 0.0005025,
+      "path": [
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "0xd233d1f6fd11640081abb8db125f722b5dc729dc",
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+      ],
+      "pools": [
+        "0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852",
+        "0x50b6071561f068963bcfe2b341126cd6accafafb",
+        "0x582e3da39948c6339433008703211ad2c13eb2ac"
+      ],
+      "profit_eth": 116.15274793944609,
+      "profit_ratio": 231150.74714317627,
+      "rank": 1
+    },
+    {
+      "expected_output_eth": 56.431488748828315,
+      "optimal_input_eth": 20.528952438209707,
+      "path": [
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "0x6b175474e89094c44da98b954eedeac495271d0f",
+        "0xd233d1f6fd11640081abb8db125f722b5dc729dc",
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+      ],
+      "pools": [
+        "0xa478c2975ab1ea89e8196811f51a7b7ade33eb11",
+        "0x1d1126cc2c77384448913b41fbf308563aae1f16",
+        "0x582e3da39948c6339433008703211ad2c13eb2ac"
+      ],
+      "profit_eth": 35.90253631061861,
+      "profit_ratio": 2.748873276348708,
+      "rank": 2
+    },
+    {
+      "expected_output_eth": 42.96517794443209,
+      "optimal_input_eth": 7.88230273196978,
+      "path": [
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "0xd46ba6d942050d489dbd938a2c909a5d5039a161",
+        "0xd233d1f6fd11640081abb8db125f722b5dc729dc",
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+      ],
+      "pools": [
+        "0xc5be99a02c6857f9eac67bbce58df5572498f40c",
+        "0xab7b749a56322e15ecd685077ccb69ac9fc5dc0e",
+        "0x582e3da39948c6339433008703211ad2c13eb2ac"
+      ],
+      "profit_eth": 35.08287521246231,
+      "profit_ratio": 5.450840878030466,
+      "rank": 3
+    },
+    {
+      "expected_output_eth": 28.232221818231316,
+      "optimal_input_eth": 10.437379840788388,
+      "path": [
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "0xd233d1f6fd11640081abb8db125f722b5dc729dc",
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+      ],
+      "pools": [
+        "0xb4e16d0168e52d35cacd2c6185b44281ec28c9dc",
+        "0xf6c0428f56f9ca7ed54bd824a4856e92c3a8e401",
+        "0x582e3da39948c6339433008703211ad2c13eb2ac"
+      ],
+      "profit_eth": 17.79484197744293,
+      "profit_ratio": 2.704914667175588,
+      "rank": 4
+    },
+    {
+      "expected_output_eth": 21.27864043496488,
+      "optimal_input_eth": 14.02688443728301,
+      "path": [
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "0x514910771af9ca656af840dff83e8264ecf986ca",
+        "0xd233d1f6fd11640081abb8db125f722b5dc729dc",
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+      ],
+      "pools": [
+        "0xa2107fa5b38d9bbd2c461d6edf11b11a50f6b974",
+        "0x81a8bd7f2b29cee72aae18da9b4637acf4bc125a",
+        "0x582e3da39948c6339433008703211ad2c13eb2ac"
+      ],
+      "profit_eth": 7.251755997681871,
+      "profit_ratio": 1.516989787012641,
+      "rank": 5
+    },
+    {
+      "expected_output_eth": 17.727504190307606,
+      "optimal_input_eth": 11.632000392968168,
+      "path": [
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "0xc00e94cb662c3520282e6f5717214004a7f26888",
+        "0xd233d1f6fd11640081abb8db125f722b5dc729dc",
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+      ],
+      "pools": [
+        "0xcffdded873554f362ac02f8fb1f02e5ada10516f",
+        "0x728102a5ba2c67f2250002c0a4418724019862ae",
+        "0x582e3da39948c6339433008703211ad2c13eb2ac"
+      ],
+      "profit_eth": 6.095503797339438,
+      "profit_ratio": 1.5240288507060507,
+      "rank": 6
+    },
+    {
+      "expected_output_eth": 2.182869939086513,
+      "optimal_input_eth": 0.5425170833361386,
+      "path": [
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e",
+        "0xd233d1f6fd11640081abb8db125f722b5dc729dc",
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+      ],
+      "pools": [
+        "0x2fdbadf3c4d5a8666bc06645b8358ab803996e28",
+        "0x485d20e8aac9f7c6a39d05147737487ff4093af4",
+        "0x582e3da39948c6339433008703211ad2c13eb2ac"
+      ],
+      "profit_eth": 1.6403528557503746,
+      "profit_ratio": 4.023596686878941,
+      "rank": 7
+    },
+    {
+      "expected_output_eth": 1.679775254086719,
+      "optimal_input_eth": 1.6190150797595706,
+      "path": [
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "0xd233d1f6fd11640081abb8db125f722b5dc729dc",
+        "0x9f8f72aa9304c8b593d555f12ef6589cc3a579a2",
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+      ],
+      "pools": [
+        "0x582e3da39948c6339433008703211ad2c13eb2ac",
+        "0xa16a3cbc92d77b720a851d33a91890c4fbfb0299",
+        "0xc2adda861f89bbb333c90c492cb837741916a225"
+      ],
+      "profit_eth": 0.06076017432714842,
+      "profit_ratio": 1.0375290972188915,
+      "rank": 8
+    },
+    {
+      "expected_output_eth": 0.5258460418456322,
+      "optimal_input_eth": 0.5113576129809887,
+      "path": [
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "0xc690f7c7fcffa6a82b79fab7508c466fefdfc8c5",
+        "0xd9016a907dc0ecfa3ca425ab20b6b785b42f2373",
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+      ],
+      "pools": [
+        "0x80ddbeeb05788980caa0b1b433b40d4443f4439e",
+        "0xc8aa5662c8708225bfdf7f6ce3267579de8f2d06",
+        "0x4c083084c9d50334b343c44ec97d16011303cc73"
+      ],
+      "profit_eth": 0.014488428864643521,
+      "profit_ratio": 1.028333261296693,
+      "rank": 9
+    },
+    {
+      "expected_output_eth": 0.5261046428113638,
+      "optimal_input_eth": 0.5228623176388727,
+      "path": [
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "0xa91ac63d040deb1b7a5e4d4134ad23eb0ba07e14",
+        "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+      ],
+      "pools": [
+        "0x9e98deac1a416c9ce3c892bd8eef586f1291ca35",
+        "0xf0d1109e723cb06e400e2e57d0b6c7c32bedf61a",
+        "0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852"
+      ],
+      "profit_eth": 0.003242325172491123,
+      "profit_ratio": 1.006201106989566,
+      "rank": 10
+    }
+  ]
+}

@@ -1,10 +1,14 @@
 #include <iostream>
 #include <iomanip>
+#include <fstream>
+#include <nlohmann/json.hpp>
 #include "pool.h"
 #include "pool_parser.h"
 #include "graph.h"
 #include "amm.h"
 #include "arbitrage.h"
+
+using json = nlohmann::json;
 
 int main(int argc, char* argv[]) {
     std::string dataPath = (argc > 1) ? argv[1] : "../../v2pools.json";
@@ -61,6 +65,29 @@ int main(int argc, char* argv[]) {
         std::cout << "Profit: " << c.profit << " ETH" << std::endl;
         std::cout << "Profit Ratio: " << c.profitRatio << "x" << std::endl;
     }
+
+    // Write JSON output
+    json output;
+    output["cycles"] = json::array();
+    for (size_t i = 0; i < top10.size(); i++) {
+        const auto& c = top10[i];
+        json entry;
+        entry["rank"] = i + 1;
+        entry["path"] = c.tokens;
+        json poolIds = json::array();
+        for (const auto* p : c.pools) poolIds.push_back(p->id);
+        entry["pools"] = poolIds;
+        entry["optimal_input_eth"] = c.optimalInput;
+        entry["expected_output_eth"] = c.expectedOutput;
+        entry["profit_eth"] = c.profit;
+        entry["profit_ratio"] = c.profitRatio;
+        output["cycles"].push_back(entry);
+    }
+
+    std::string outPath = "top10_cycles.json";
+    std::ofstream outFile(outPath);
+    outFile << output.dump(2) << std::endl;
+    std::cout << "\nResults written to " << outPath << std::endl;
 
     return 0;
 }
