@@ -1,0 +1,7 @@
+part1/build/
+part2/out/
+part2/cache/
+part2/lib/
+.DS_Store
+~$*
+*.o
