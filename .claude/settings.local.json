@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"/Users/user/github repos/on-chain arbitrage task\" && python3 -c \"\nfrom docx import Document\ndoc = Document\\('DEX_Arbitrage_Mini_Challenge.docx'\\)\nfor para in doc.paragraphs:\n    print\\(para.text\\)\nfor table in doc.tables:\n    for row in table.rows:\n        print\\(' | '.join\\(cell.text for cell in row.cells\\)\\)\n\")",
+      "Bash(pip3 install:*)",
+      "Bash(cd \"/Users/user/github repos/on-chain arbitrage task\" && python3 -c \"\nfrom docx import Document\ndoc = Document\\('DEX_Arbitrage_Mini_Challenge.docx'\\)\nfor para in doc.paragraphs:\n    print\\(para.text\\)\nprint\\('--- TABLES ---'\\)\nfor table in doc.tables:\n    for row in table.rows:\n        print\\(' | '.join\\(cell.text for cell in row.cells\\)\\)\n    print\\('---'\\)\n\")",
+      "Bash(head -c 5000 \"/Users/user/github repos/on-chain arbitrage task/v2pools.json\")",
+      "Bash(which cmake:*)",
+      "Bash(clang++ --version 2>/dev/null | head -2; which brew && brew --version | head -1)",
+      "Bash(brew list:*)"
+    ]
+  }
+}
