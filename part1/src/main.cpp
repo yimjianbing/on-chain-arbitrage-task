@@ -1,9 +1,16 @@
 #include <iostream>
 #include "pool.h"
+#include "pool_parser.h"
 
 int main(int argc, char* argv[]) {
-    std::string dataPath = (argc > 1) ? argv[1] : "../v2pools.json";
+    std::string dataPath = (argc > 1) ? argv[1] : "../../v2pools.json";
     std::cout << "DEX Arbitrage Detector" << std::endl;
-    std::cout << "Data: " << dataPath << std::endl;
+
+    auto pools = loadPools(dataPath);
+    if (pools.empty()) {
+        std::cerr << "No pools loaded." << std::endl;
+        return 1;
+    }
+
     return 0;
 }
